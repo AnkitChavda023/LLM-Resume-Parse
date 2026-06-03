@@ -1,0 +1,11 @@
+streamlit
+pypdf
+pymupdf
+pydantic
+python-dotenv
+pandas
+easyocr
+pillow
+numpy
+requests
+google-generativeai
