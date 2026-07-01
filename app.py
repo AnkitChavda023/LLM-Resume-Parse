@@ -147,7 +147,7 @@ with st.sidebar:
 
     # initialize all provider vars to prevent NameErrors
     ollama_host = os.getenv("OLLAMA_HOST", "http://localhost:11434")
-    ollama_model = "llama3.2:3b"
+    ollama_model = os.getenv("OLLAMA_MODEL", "llama3.2:3b")
 
     truncation_limit = 6000
 

@@ -2,6 +2,9 @@
 
 A Streamlit app that turns resumes (PDF or image) into structured JSON using OCR and a local LLM (Ollama), with a built-in evaluation mode that reports Precision, Recall and F1 per field. Built for Assignment 3 (task T13.1, Resume Parser).
 
+## Demo
+
+▶️ [Watch the demo video](Assets/Demo.mp4)
 
 ## Features
 
@@ -18,7 +21,8 @@ resume_parser/
   schema.py             Pydantic schema and field definitions
   evaluator.py          Metrics against labeled data
 data/                   Labels (NER JSON), sample resumes
-docs/                   Report (LaTeX / PDF / Markdown), screenshots, demo video
+Assets/                 Demo video
+docs/                   Report (LaTeX / PDF / Markdown), screenshots
 .streamlit/config.toml  UI theme and upload limit
 ```
 
